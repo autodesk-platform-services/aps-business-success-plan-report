@@ -18,7 +18,7 @@
   },
   "homepage": "https://github.com/autodesk-platform-services/aps-business-success-reportt#readme",
   "dependencies": {
-    "gh-pages": "^4.0.0"
+    "gh-pages": "^6.3.0"
   },
   "devDependencies": {
     "prettier": "2.7.1"
